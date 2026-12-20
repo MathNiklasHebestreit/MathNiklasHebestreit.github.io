@@ -21,6 +21,20 @@ An introduction to the art of mathematical problem solving. Working through prob
 
 [Course page](https://www.math.uni-tuebingen.de/de/forschung/kombinatorische-algebraische-geometrie/lehre/wise-26-27/problem-solving-strategies)
 
+Here you can find the exercise sheets of the lecture:
+
+| Sheet | Topic |
+| --- | --- |
+| [Sheet 1]({{ '/assets/pdf/sheet-1.pdf' | relative_url }}) | Colouring arguments, invariants and Battleship strategies |
+| [Sheet 2]({{ '/assets/pdf/sheet-2.pdf' | relative_url }}) | Combinatorial proofs: bijections, partitions and counting surjections |
+| [Sheet 3]({{ '/assets/pdf/sheet-3.pdf' | relative_url }}) | Lattice paths and mathematical induction |
+| [Sheet 4]({{ '/assets/pdf/sheet-4.pdf' | relative_url }}) | The pigeonhole principle |
+| [Sheet 5]({{ '/assets/pdf/sheet-5.pdf' | relative_url }}) | Invariants and monovariants |
+| [Sheet 6]({{ '/assets/pdf/sheet-6.pdf' | relative_url }}) | Inequalities: AM-GM, Bernoulli, rearrangement and Chebyshev |
+| [Sheet 7]({{ '/assets/pdf/sheet-7.pdf' | relative_url }}) | Graph theory: degrees, Euler trails, trees and adjacency matrices |
+| [Sheet 8]({{ '/assets/pdf/sheet-8.pdf' | relative_url }}) | Sperner's lemma, Brouwer's fixed point theorem and envy-free cake cutting |
+| [Sheet 9]({{ '/assets/pdf/sheet-9.pdf' | relative_url }}) | Applications of Brouwer's fixed point theorem: Perron's theorem, vector fields and the no-retraction theorem |
+
 ## Past courses
 
 ### Software Obfuscation and Deobfuscation with Mixed Boolean-Arithmetic Expressions

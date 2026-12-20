@@ -34,6 +34,20 @@ Here you can find the exercise sheets of the lecture:
 | [Sheet 7]({{ '/assets/pdf/sheet-7.pdf' | relative_url }}) | Graph theory: degrees, Euler trails, trees and adjacency matrices |
 | [Sheet 8]({{ '/assets/pdf/sheet-8.pdf' | relative_url }}) | Sperner's lemma, Brouwer's fixed point theorem and envy-free cake cutting |
 | [Sheet 9]({{ '/assets/pdf/sheet-9.pdf' | relative_url }}) | Applications of Brouwer's fixed point theorem: Perron's theorem, vector fields and the no-retraction theorem |
+{: .table .table-sm .sheet-table}
+
+<style>
+  .sheet-table th:first-child,
+  .sheet-table td:first-child {
+    width: 6rem;
+    white-space: nowrap;
+  }
+  .sheet-table th,
+  .sheet-table td {
+    padding: 0.2rem 0.5rem;
+    line-height: 1.35;
+  }
+</style>
 
 ## Past courses
 

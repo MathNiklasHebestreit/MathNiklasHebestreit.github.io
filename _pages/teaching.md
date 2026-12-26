@@ -94,6 +94,22 @@ A course closely related to my doctoral research. It shows how many problems in 
 
 **Topics:** the fixed point theorems of Banach, Brouwer and Schauder, the Leray–Schauder principle, compact operators, projections and best approximation in Hilbert spaces, variational inequalities in $$\mathbb{R}^d$$ and in Hilbert spaces, the Lax–Milgram theorem, the theorem of Lions and Stampacchia, Minty’s lemma, and regularization methods.
 
+The exercise sheets of the lecture are as follows:
+
+| Sheet | Topic |
+| --- | --- |
+| [Sheet 1]({{ '/assets/pdf/nonlinear-analysis-homework-1.pdf' | relative_url }}) | Banach's fixed point theorem |
+| [Sheet 2]({{ '/assets/pdf/nonlinear-analysis-homework-2.pdf' | relative_url }}) | Semilinear boundary value problems |
+| [Sheet 3]({{ '/assets/pdf/nonlinear-analysis-homework-3.pdf' | relative_url }}) | Fixed point sequences, intersecting curves |
+| [Sheet 4]({{ '/assets/pdf/nonlinear-analysis-homework-4.pdf' | relative_url }}) | Brouwer's fixed point theorem |
+| [Sheet 5]({{ '/assets/pdf/nonlinear-analysis-homework-5.pdf' | relative_url }}) | Compact operators, periodic solutions |
+| [Sheet 6]({{ '/assets/pdf/nonlinear-analysis-homework-6.pdf' | relative_url }}) | Schauder's fixed point theorem |
+| [Sheet 7]({{ '/assets/pdf/nonlinear-analysis-homework-7.pdf' | relative_url }}) | Initial value problems, integral operators |
+| [Sheet 8]({{ '/assets/pdf/nonlinear-analysis-homework-8.pdf' | relative_url }}) | Leray-Schauder, best approximation |
+| [Sheet 9]({{ '/assets/pdf/nonlinear-analysis-homework-9.pdf' | relative_url }}) | Variational inequalities |
+| [Sheet 10]({{ '/assets/pdf/nonlinear-analysis-homework-10.pdf' | relative_url }}) | Quasi-variational inequalities, operator sums |
+{: .table .table-sm .sheet-table}
+
 ## Earlier teaching
 
 During my doctorate at Martin Luther University Halle-Wittenberg (2016–2019), I taught exercise classes, tutorials and lectures, and co-organized a mathematics correspondence program in which students in grades 10 and 11 worked on challenging problems from many areas of mathematics.

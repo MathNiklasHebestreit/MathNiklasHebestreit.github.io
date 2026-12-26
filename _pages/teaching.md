@@ -57,6 +57,21 @@ Mixed Boolean-arithmetic (MBA) expressions combine Boolean and arithmetic operat
 
 **Topics:** algebra and number theory (divisibility, Euclid’s algorithm, rings, quotient rings, computation in $$\mathbb{Z}/n\mathbb{Z}$$), permutation polynomials, linear algebra over rings (modules, determinants, Hermite normal form), Boolean algebras and Boolean functions, linear and polynomial MBA expressions, MBA-based obfuscation (permutation polynomials, rewrite rules, complexity metrics, existing tools), and MBA-based deobfuscation (simplification rules, program synthesis, comparison of tools).
 
+The exercise sheets of the lecture are as follows:
+
+| Sheet | Topic |
+| --- | --- |
+| [Sheet 1]({{ '/assets/pdf/obf-homework-1.pdf' | relative_url }}) | Ideals and primes |
+| [Sheet 2]({{ '/assets/pdf/obf-homework-2.pdf' | relative_url }}) | Fibonacci numbers, floor function and bit-length |
+| [Sheet 3]({{ '/assets/pdf/obf-homework-3.pdf' | relative_url }}) | Gcd, ideals and commutative rings |
+| [Sheet 4]({{ '/assets/pdf/obf-homework-4.pdf' | relative_url }}) | Quotient ring and repeated-squaring algorithm |
+| [Sheet 5]({{ '/assets/pdf/obf-homework-5.pdf' | relative_url }}) | Newton–Raphson inversion method, ring isomorphism and bit number operations |
+| [Sheet 6]({{ '/assets/pdf/obf-homework-6.pdf' | relative_url }}) | Boolean algebras and Boolean functions |
+| [Sheet 7]({{ '/assets/pdf/obf-homework-7.pdf' | relative_url }}) | Bit-wise functions, linear MBAs and deobfuscation of MBAs |
+| [Sheet 8]({{ '/assets/pdf/obf-homework-8.pdf' | relative_url }}) | Complexity metrics and permutation polynomials |
+| [Sheet 9]({{ '/assets/pdf/obf-homework-9.pdf' | relative_url }}) | SiMBA deobfuscation tool and MBA-Solver |
+{: .table .table-sm .sheet-table}
+
 ### Mathematical Foundations of Cryptography
 
 _University of Tübingen · Winter semester 2025/26 · Lecture with exercise classes_

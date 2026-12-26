@@ -17,11 +17,9 @@ _University of Tübingen · Winter semester 2026/27 · Lecture with exercise cla
 
 An introduction to the art of mathematical problem solving. Working through problems of the kind posed in mathematical competitions, students build a broad repertoire of proof techniques, principles and heuristics and learn to apply them on their own. The course is designed as a workshop: part of the time is devoted to solving, discussing and presenting problems. The lecture notes were written together with Clemens Hlauschek.
 
-**Topics:** Pólya’s problem-solving scheme, proof techniques (direct proof, contradiction, contraposition, induction), sets and mappings, elementary combinatorics and counting, the pigeonhole principle, invariance and monovariance, the extremal principle, colouring proofs, graph theory (including Sperner’s lemma, Brouwer’s fixed point theorem and matchings), games and winning strategies (Hex, Nim), advanced integration techniques, the subset-sum problem and the Merkle–Hellman cryptosystem, and foundations of probability.
+**Topics:** Pólya’s problem-solving scheme, proof techniques (direct proof, contradiction, contraposition, induction), sets and mappings, elementary combinatorics and counting, the pigeonhole principle, invariance and monovariance, the extremal principle, colouring proofs, graph theory (including Sperner’s lemma, Brouwer’s fixed point theorem and matchings), games and winning strategies (Hex, Nim, Tic-Tac-Toe), advanced integration techniques, basics of number theory
 
-[Course page](https://www.math.uni-tuebingen.de/de/forschung/kombinatorische-algebraische-geometrie/lehre/wise-26-27/problem-solving-strategies)
-
-Here you can find the exercise sheets of the lecture:
+You can find the course page [here](https://www.math.uni-tuebingen.de/de/forschung/kombinatorische-algebraische-geometrie/lehre/wise-26-27/problem-solving-strategies). The exercise sheets of the lecture are as follows:
 
 | Sheet | Topic |
 | --- | --- |
@@ -55,7 +53,7 @@ Here you can find the exercise sheets of the lecture:
 
 _University of Tübingen · Summer semester 2026 · Lecture with exercise classes_
 
-Mixed Boolean-arithmetic (MBA) expressions combine Boolean and arithmetic operations and play a central role in protecting software against reverse engineering, as well as in breaking such protections. This course gives a rigorous, self-contained mathematical introduction to MBA expressions and their use in obfuscation and deobfuscation, with full proofs and carefully chosen examples that highlight both the strengths and the limitations of current techniques.
+Mixed Boolean-arithmetic (MBA) expressions combine Boolean and arithmetic operations and play a central role in protecting software against reverse engineering, as well as in breaking such protections. This course gives a rigorous, self-contained mathematical introduction to MBA expressions and their use in obfuscation and deobfuscation, with full proofs and carefully chosen examples that highlight both the strengths and the limitations of current techniques. Feel free to play around with the [online tool](https://github.com/plzin/mba). Some more information may be found [here](https://plzin.github.io/posts/mba).
 
 **Topics:** algebra and number theory (divisibility, Euclid’s algorithm, rings, quotient rings, computation in $$\mathbb{Z}/n\mathbb{Z}$$), permutation polynomials, linear algebra over rings (modules, determinants, Hermite normal form), Boolean algebras and Boolean functions, linear and polynomial MBA expressions, MBA-based obfuscation (permutation polynomials, rewrite rules, complexity metrics, existing tools), and MBA-based deobfuscation (simplification rules, program synthesis, comparison of tools).
 
